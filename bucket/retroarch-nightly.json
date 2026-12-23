@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-22",
+    "version": "2026-12-23",
     "description": "Frontend for emulators, game engines and media players",
     "homepage": "https://www.retroarch.com/",
     "license": {
@@ -8,13 +8,13 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/2026-12-22_RetroArch.7z",
-            "hash": "8f3fbbc257ebb32db3210d5573284325466fd574d06ac8c81d13023fe3dcb012",
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/2026-12-23_RetroArch.7z",
+            "hash": "e22e7136e0b29581fc955bc95f868a34aa23c00783799841b3e0a3d007d727c5",
             "extract_dir": "RetroArch-Win64"
         },
         "32bit": {
-            "url": "https://buildbot.libretro.com/nightly/windows/x86/2026-12-22_RetroArch.7z",
-            "hash": "11bbc5e8540ca2b2ae4bc4f0b1636fe9105cf7915ea2180f30c4e0743d390314",
+            "url": "https://buildbot.libretro.com/nightly/windows/x86/2026-12-23_RetroArch.7z",
+            "hash": "0983a034e7b6c49db4166aab638dba46889ce14c6eb88f10603fdab8c9faccb8",
             "extract_dir": "RetroArch-Win32"
         }
     },
